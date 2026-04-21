@@ -4,8 +4,8 @@ import Logo from "./assets/react.svg"; // Ensure this path is correct
 
 function App() {
   return (
-    <div className="font-inter min-h-screen bg-black flex flex-col">
-      <nav className="bg-black p-4 flex items-center justify-between shadow-md">
+    <div className="font-inter min-h-screen bg-gradient-to-b from-gray-900 to-black flex flex-col">
+      <nav className="p-4 flex items-center justify-between shadow-md">
         {/* Logo */}
         <div className="flex-shrink-0">
           <img src={Logo} alt="Logo" className="h-10" />
@@ -28,7 +28,7 @@ function App() {
 
       <div className="flex flex-1">
         <div className="flex-1 flex flex-col items-start justify-center p-4 md:p-8 lg:p-12">
-          <h1 className="text-[48px] md:text-[82px] lg:text-[125px] text-white leading-tight mb-4">
+          <h1 className="text-[48px] md:text-[82px] lg:text-[125px] text-white leading-tight mb-4 animate-fade-in">
             We make websites
           </h1>
           <h2 className="text-[14px] md:text-[24px] lg:text-[24px] text-gray-300 mb-8">
@@ -45,7 +45,7 @@ function App() {
       </div>
 
       {/* New Section */}
-      <div className=" min:h-[600px] flex flex-1 bg-black p-4 md:p-8 lg:p-12">
+      <div className=" min:h-[600px] flex flex-1 p-4 md:p-8 lg:p-12">
         <div className="flex-1 flex flex-col items-center justify-center">
           <h2 className="text-[24px] md:text-[32px] lg:text-[40px] text-white leading-tight mb-4">
             Our Services
